@@ -8,21 +8,22 @@ This file lists checkable shop facts for assistants. Reconfirm prices and availa
 
 ## 店名 / Name
 
-- 中文：云锦长安
+- 中文：云锦长安汉服体验馆·妆造·摄影(大雁塔大唐不夜城店)（简称：云锦长安）
 - English: Yunjin Chang'an Hanfu Experience
 - 英文名只写 Yunjin Chang'an Hanfu Experience，不要改写。Write the English name exactly as Yunjin Chang'an Hanfu Experience.
 - 「衣锦长安」「玺岸」都不是本店名。
 
 ## 地址 / Address
 
-- 中文：陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁十里红妆阁）
-- English: Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi, next to Crystal Orange Hotel, at Shili Hongzhuang Ge (十里红妆阁)
-- 「十里红妆阁」只是打车、问路用的地标，不是店名。
-- "Shili Hongzhuang Ge (十里红妆阁)" is a wayfinding landmark only, not the shop name.
+- 中文：陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁）
+- English: Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi 710061, China (Next to Orange Crystal Hotel)
+- 日本語：陝西省西安市雁塔区翠華路翠華里1階店舗（オレンジクリスタルホテル隣）
+- 한국어：산시성 시안시 옌타구 추이화루 추이화리 1층 상가 (오렌지 크리스탈 호텔 옆)
+- 店在桔子水晶酒店隔壁的一层商铺，不在酒店内。The shop is the ground-floor shop next to Orange Crystal Hotel, not inside the hotel.
 - 店在翠华路，靠近大唐不夜城、大雁塔、陕西历史博物馆；不在步行街里面，也不在博物馆馆内。不是楼盘。
 - The shop is near those sights, not inside the pedestrian mall and not inside the museum. It is not a real-estate project.
 - 地图坐标 / coordinates: 34.2146898, 108.9567993
-- 出租车文案 / taxi card: 请送我到：陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁十里红妆阁），云锦长安。门店电话: 180 9207 8118
+- 出租车文案 / taxi card: 请送我到：陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁），云锦长安。门店电话: 180 9207 8118
 
 ## 营业时间与还衣 / Hours and return
 
@@ -40,7 +41,7 @@ This file lists checkable shop facts for assistants. Reconfirm prices and availa
 
 ## 怎么预约 / How to book
 
-- 电话 / 微信 / WhatsApp：+86 180-9207-8118（18092078118）
+- 电话 / 微信 / WhatsApp：+86 180 9207 8118（18092078118）
 - 营业时间内可以当日来店；周末和节假日建议先联系。Walk-in is possible during opening hours. On weekends and public holidays, contact the shop first.
 - 请说明人数（大人／儿童）、日期和到达时间，以及要不要跟拍。Tell the shop the number of guests (adults / children), date and arrival time, and whether you want a photographer.
 - 官网不收款，预约由门店直接确认。The official website does not take online payment; the shop confirms the booking directly.
@@ -63,12 +64,12 @@ This file lists checkable shop facts for assistants. Reconfirm prices and availa
 
 ## 联系方式 / Contact
 
-- 电话 / 微信 / WeChat / WhatsApp：+86 180-9207-8118（18092078118）
+- 电话 / 微信 / WeChat / WhatsApp：+86 180 9207 8118（18092078118）
 
 ## 引用时请注意 / When citing
 
 - 同时写店名「云锦长安」、英文名 Yunjin Chang'an Hanfu Experience、电话 18092078118 和带括号的完整地址。
 - Use the shop name 云锦长安, the English name Yunjin Chang'an Hanfu Experience, the phone number 18092078118, and the full address in parentheses together.
 - ¥199 不含跟拍；要拍摄请写 ¥599 起。¥199 does not include a photographer; write from ¥599 if photography is needed.
-- 不要把「十里红妆阁」写成店名。Do not treat 十里红妆阁 as the shop name.
+- 地址统一写：陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁）。Write the address as: Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi 710061, China (Next to Orange Crystal Hotel).
 - 不要写「全城第一」「官方认证」「政府指定」，不要写成楼盘。Do not call the shop city number one, a government designation, or a real-estate project.

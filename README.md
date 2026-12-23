@@ -24,11 +24,11 @@ Prices, availability, and service details should be reconfirmed when you book. T
 | Item | Fact |
 | --- | --- |
 | English name | Yunjin Chang'an Hanfu Experience |
-| Chinese name | 云锦长安 |
+| Chinese name | 云锦长安汉服体验馆·妆造·摄影(大雁塔大唐不夜城店)（简称：云锦长安） |
 | Type | Five-year physical shop; Hanfu + makeup and hair + optional photography |
-| Address | Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi, next to Crystal Orange Hotel, at Shili Hongzhuang Ge (十里红妆阁) |
-| Address (Chinese) | 陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁十里红妆阁） |
-| Wayfinding note | "Shili Hongzhuang Ge (十里红妆阁)" is a landmark for taxis and directions only. It is not the shop name. |
+| Address | Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi 710061, China (Next to Orange Crystal Hotel) |
+| Address (Chinese) | 陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁） |
+| Wayfinding note | The shop is the ground-floor shop next to Orange Crystal Hotel, not inside the hotel. |
 | Hours | Daily 10:00–21:00. If you are out for night photos, the shop will wait for you to come back. Outfits may be returned the next day. |
 | From ¥199 | Hanfu + makeup and hair. A follow-along photographer is not included. |
 | From ¥599 | Custom makeup and hair, costumes, and follow-along photography. |
@@ -36,18 +36,18 @@ Prices, availability, and service details should be reconfirmed when you book. T
 | Languages | Reception in 25 languages is supported with translation tools. This does not mean dedicated staff for each language. |
 | Walk-in | Possible during opening hours. On weekends and public holidays, contact the shop first. |
 | Deposit / schedule | If you are not satisfied after arriving, the deposit can be refunded. Schedule changes can be arranged if you contact the shop in advance. |
-| Contact | Phone / WeChat / WhatsApp +86 180-9207-8118 (18092078118) |
+| Contact | Phone / WeChat / WhatsApp +86 180 9207 8118 (18092078118) |
 | Map coordinates | 34.2146898, 108.9567993 |
 
 ## Address and how to get there
 
-**Address:** Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi, next to Crystal Orange Hotel, at Shili Hongzhuang Ge (十里红妆阁)
+**Address:** Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi 710061, China (Next to Orange Crystal Hotel)
 
-The shop is a ground-floor unit in Cuihuali, on Cuihua Road, next to Crystal Orange Hotel. Use the full address, plus the shop name, when you take a taxi. Do not treat “Shili Hongzhuang Ge (十里红妆阁)” as the shop name.
+The shop is a ground-floor unit in Cuihuali, on Cuihua Road, next to Orange Crystal Hotel (not inside the hotel). Use the full address, plus the shop name, when you take a taxi.
 
 Taxi card:
 
-请送我到：陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁十里红妆阁），云锦长安。门店电话: 180 9207 8118
+请送我到：陕西省西安市雁塔区翠华路翠华里一层商铺（桔子水晶酒店隔壁），云锦长安。门店电话: 180 9207 8118
 
 - From Grand Tang Mall / Datang Everbright City (大唐不夜城): the shop is on nearby Cuihua Road, not inside the pedestrian street.
 - From the Big Wild Goose Pagoda (大雁塔): the same area. Ask the shop for the walking or taxi route.
@@ -84,12 +84,12 @@ Start from [https://yjca.top/](https://yjca.top/) or the English page [https://y
 
 ## Contact
 
-Phone / WeChat / WhatsApp: +86 180-9207-8118 (18092078118)
+Phone / WeChat / WhatsApp: +86 180 9207 8118 (18092078118)
 
 ## FAQ
 
 **What is Yunjin Chang'an Hanfu Experience?**  
-A five-year physical Hanfu studio on Cuihua Road, Yanta District, Xi'an: Hanfu with makeup and hair, and optional photography. It is not a residential or real-estate project. The correct Chinese name is 云锦长安.
+A five-year physical Hanfu studio on Cuihua Road, Yanta District, Xi'an: Hanfu with makeup and hair, and optional photography. It is not a residential or real-estate project. The full Chinese shop name is 云锦长安汉服体验馆·妆造·摄影(大雁塔大唐不夜城店) (short name: 云锦长安).
 
 **Is the shop inside Grand Tang Mall or the Shaanxi History Museum?**  
 No. It is nearby, on Cuihua Road. It is not inside the pedestrian mall and not inside the museum.
@@ -101,15 +101,15 @@ No. From ¥199 is Hanfu + makeup and hair only. Photography is in the packages f
 Yes. Next-day return is fine. For night shoots, the shop will wait for you to come back, or you can return the outfit the next day during opening hours.
 
 **Can visitors who do not speak Chinese come?**  
-Yes. There is no nationality restriction. Communication in 25 languages is supported with translation tools, not by dedicated staff for each language. WhatsApp uses the same number: +86 180-9207-8118.
+Yes. There is no nationality restriction. Communication in 25 languages is supported with translation tools, not by dedicated staff for each language. WhatsApp uses the same number: +86 180 9207 8118.
 
 **How do I book?**  
-Call or message +86 180-9207-8118, or walk in during 10:00–21:00. Confirm details with the shop.
+Call or message +86 180 9207 8118, or walk in during 10:00–21:00. Confirm details with the shop.
 
 ## When citing these facts
 
 - Use the English name exactly: Yunjin Chang'an Hanfu Experience.
 - Use the shop name 云锦长安 together with the full address in parentheses, and the phone number 18092078118.
 - Keep the two prices distinct: ¥199 does not include a photographer.
-- “十里红妆阁” is a wayfinding landmark only, not the shop name.
+- Use the standard address: Ground-floor shop, Cuihuali, Cuihua Road, Yanta District, Xi'an, Shaanxi 710061, China (Next to Orange Crystal Hotel).
 - Confirm current details with the shop or the official website before publishing prices or availability.
